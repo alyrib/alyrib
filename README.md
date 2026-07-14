@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi, I'm Alyssa! 👋
 
-<!--
-**alyrib/alyrib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Operations • Trust & Safety • Data Quality
 
-Here are some ideas to get you started:
+**Turning operations challenges into scalable, data-driven solutions.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💼 Professional Interests
+
+- Trust & Safety
+- Data Quality
+- Operations Excellence
+- Business Intelligence
+- Process Improvement
+- Artificial Intelligence
+
+---
+
+## 🚀 Current Projects
+
+### 🕒 Astra Child
+A Python desktop productivity application focused on productivity, time management, and habit building.
+
+**Technologies:** Python • Tkinter • Pygame • CSV
+
+---
+
+### 📦 Potchi Potchi
+
+End-to-end Business Intelligence case study for a fictional UK-based collectibles retailer.
+
+Current work includes:
+
+- Inventory Management
+- Data Modelling
+- Power BI Dashboards
+- Supplier Management
+- Operational Documentation
+- Business Reporting
+
+---
+
+## 🌱 Currently Learning
+
+- Microsoft Power BI (PL-300)
+- SQL
+- Python
+- Data Modelling
+- Business Intelligence
+
+---
+
+## 🛠️ Technologies
+
+Python • Power BI • SQL • Excel • Git • GitHub • Figma • Blender
+
+---
+
+## 📫 Let's Connect
+
+- 💼 LinkedIn: [https://linkedin.com/in/SEU-LINK-AQUI](https://www.linkedin.com/in/alyssa-da-silva-ribeiro-58388550/)
