@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/profile-banner.png" alt="Profile Banner" width="100%">
+</p>
+
+<br>
+
 # Hi, I'm Alyssa! 👋
 
 ### Operations • Trust & Safety • Data Quality
