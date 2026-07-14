@@ -59,4 +59,4 @@ Python • Power BI • SQL • Excel • Git • GitHub • Figma • Blender
 
 ## 📫 Let's Connect
 
-- 💼 LinkedIn: [https://linkedin.com/in/SEU-LINK-AQUI](https://www.linkedin.com/in/alyssa-da-silva-ribeiro-58388550/)
+💼 **LinkedIn:** [Alyssa Ribeiro](https://www.linkedin.com/in/alyssa-da-silva-ribeiro-58388550/)
